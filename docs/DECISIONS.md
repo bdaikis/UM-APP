@@ -1,0 +1,39 @@
+# Decisions and open questions
+
+Add a row when something is decided. Move a question up to the log when it is answered.
+
+## Decision log
+
+| Date | Decision |
+|------|----------|
+| 2026-12-17 | The project is student-run for now. The goal is a POC that earns official UM support. |
+| 2026-12-17 | The pilot area is the Department of Physics. |
+| 2026-12-17 | Only UM students and staff can register. Registration requires a UM-registered identity. |
+| 2026-12-17 | Map POC: show the user's GPS position and exactly where the searched room is. No navigation yet. |
+| 2026-12-17 | Map POC includes search for amenities such as toilets, ATMs and vending machines, within physics only. |
+| 2026-12-17 | All feedback is visible to every signed-in user. Feedback is stored by the project owner. |
+| 2026-12-17 | The chatbot and booking agent are on hold until the POC is finished and UM supports the full build. |
+| 2026-12-17 | Any AI inside the app uses self-hosted open models only, running on the project's own server. |
+| 2026-12-17 | The 3D world is for VR and must also be displayable on UM's website. Models need not be measurement-precise. |
+| 2026-12-17 | No speech model is needed. |
+
+## Proposed, awaiting confirmation
+
+| Proposal | Reason |
+|----------|--------|
+| Expo (React Native) with TypeScript for the app | One codebase, and the same language as the 3D world. |
+| Supabase for login, data and storage | Covers accounts, places and feedback without running servers. |
+| MapLibre for the map | Open source and able to draw custom floor plans. |
+| three.js on the web for the 3D world | One link works on UM's website, in the app and in VR. |
+| Report button, posting rules and hide-a-post in the feedback POC | Public posts that name people carry legal risk for the person storing them. |
+
+## Open questions
+
+1. **Floor plans.** Will UM provide drawings for the physics buildings, or do they need to be scanned?
+2. **Identity check.** Is a verified UM email address enough to prove someone is a UM student or staff member? Which email domains count?
+3. **Feedback authorship.** Are posts shown with the author's name, or anonymous to other users while known to moderators?
+4. **Feedback about named people.** Are there rules or limits for posts that name a lecturer or staff member?
+5. **AI for asset creation.** Does "self-hosted models only" also apply to generating 3D assets, or only to AI features inside the app? This decides whether hosted tools such as Higgsfield and Tripo are allowed.
+6. **VR hardware.** Which headset is the target for testing the 3D world?
+7. **Hosting the 3D world.** Where does the web page live during the POC, before UM hosts it?
+8. **Personal data.** What does Malaysia's Personal Data Protection Act require of a student-run app that stores UM emails and user posts?
