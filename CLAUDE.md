@@ -33,7 +33,7 @@ No app code exists yet. The repository holds planning documents.
 
 ## Stack
 
-Proposed, see `docs/DECISIONS.md` for what is confirmed.
+Confirmed on 2026-12-17, see `docs/DECISIONS.md`. Do not swap a part of it without asking.
 
 - App: Expo (React Native), TypeScript, in `apps/mobile`.
 - Backend: Supabase (Postgres), with schema and access rules in `supabase/migrations`.

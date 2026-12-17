@@ -1,6 +1,6 @@
 # Architecture
 
-This is the planned design. Nothing is built yet, so treat it as the starting point and update it as decisions are made.
+The stack below is confirmed. Nothing is built yet, so the layout and data model are a starting point. Update this document as the design firms up.
 
 ## Overview
 
@@ -33,6 +33,17 @@ This is the planned design. Nothing is built yet, so treat it as the starting po
 | AI, later | Open models served with vLLM on the project's own server | Project rule: self-hosted models only. |
 
 Deferred until needed: route finding (pgRouting), document search (pgvector), and the chat interface.
+
+### Why this stack
+
+The four features span a phone app, a database, a map and a 3D world. This set lets all of them be written in one language, TypeScript, which suits a small team.
+
+- **Expo over Flutter.** The 3D world must run on UM's website and in VR, and three.js is the standard for that. React Native shares its language and component style with three.js. Expo also builds iPhone apps in the cloud, so a Mac is not required.
+- **Supabase over Firebase.** It runs on Postgres. Rooms, floors and feedback are related data, and Postgres has extensions for map queries, routing and document search that later phases need. It is open source, so UM could host it itself.
+- **MapLibre over Google or Apple Maps.** Those do not allow custom floor plans per level. MapLibre does, with no per-use fees.
+- **three.js over Unity or Unreal.** It runs in any browser, including a headset's, so one link serves the website, the app and VR. Game engines look better but need a separate app.
+
+Known trade-offs: Expo apps are slightly less smooth than fully native ones. MapLibre's React Native package has a small community, and Mapbox is the fallback. Web 3D cannot match a game engine's graphics.
 
 ## Repository layout
 

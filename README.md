@@ -32,6 +32,6 @@ Only UM students and staff can register.
 | [docs/DECISIONS.md](docs/DECISIONS.md) | Decision log and open questions |
 | [CLAUDE.md](CLAUDE.md) | Instructions for AI coding agents working in this repository |
 
-## Planned stack, in one line
+## Stack, in one line
 
 Expo (React Native) and TypeScript for the app, Supabase for login and data, MapLibre for the map, three.js for the 3D world, and open models on a self-hosted server for any AI.

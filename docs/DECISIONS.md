@@ -18,15 +18,12 @@ Add a row when something is decided. Move a question up to the log when it is an
 | 2026-12-17 | No speech model is needed. |
 | 2026-12-17 | The self-hosted rule covers AI features inside the app only. Hosted tools are allowed for creating 3D assets. Higgsfield and Tripo are the chosen tools for modelling, texturing and compositing. |
 | 2026-12-17 | The documentation lives on `main`. Changes go through pull requests. |
+| 2026-12-17 | Stack confirmed: Expo (React Native) with TypeScript for the app, Supabase for login, data and storage, MapLibre for the map, and three.js on the web for the 3D world. The reasons are in [ARCHITECTURE.md](ARCHITECTURE.md). |
 
 ## Proposed, awaiting confirmation
 
 | Proposal | Reason |
 |----------|--------|
-| Expo (React Native) with TypeScript for the app | One codebase, and the same language as the 3D world. |
-| Supabase for login, data and storage | Covers accounts, places and feedback without running servers. |
-| MapLibre for the map | Open source and able to draw custom floor plans. |
-| three.js on the web for the 3D world | One link works on UM's website, in the app and in VR. |
 | Report button, posting rules and hide-a-post in the feedback POC | Public posts that name people carry legal risk for the person storing them. |
 
 ## Open questions
