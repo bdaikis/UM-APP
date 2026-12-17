@@ -23,25 +23,33 @@ This avoids maintaining a separate VR app and going through a headset app store.
 
 | Step | What happens | Tools |
 |------|--------------|-------|
-| 1. Capture | Scan rooms and corridors with an iPhone's LiDAR. Photograph exteriors. | Apple RoomPlan, Polycam or a similar scanning app |
+| 1. Capture | Scan rooms and corridors with an iPhone's LiDAR. Photograph exteriors from several angles. | Apple RoomPlan, Polycam or a similar scanning app |
 | 2. Block out | Bring in building outlines from open map data to get position and scale. | Blender with a map-import add-on such as Blosm or BlenderGIS |
-| 3. Model | Clean up scans, build the exterior, apply photo textures. | Blender, optionally driven by an AI agent through Blender MCP |
-| 4. Props | Add furniture, lab equipment, trees and similar objects. | AI 3D generators, see below |
-| 5. Optimise | Reduce polygon counts and texture sizes so it runs on phones and headsets. Export as glTF. | Blender |
-| 6. Publish | Load the models in the web page and test in a browser and a headset. | three.js, react-three-fiber |
+| 3. Generate | Create models from the photos and scans, and from text prompts for generic objects. | Tripo, Higgsfield |
+| 4. Texture and composite | Apply and refine textures, assemble buildings, rooms and props into scenes. | Higgsfield's Blender plugin, Blender |
+| 5. Check | Compare every building and room against the reference photos and scans. Fix what does not match. | Blender |
+| 6. Optimise | Reduce polygon counts and texture sizes so it runs on phones and headsets. Export as glTF. | Blender |
+| 7. Publish | Load the models in the web page and test in a browser and a headset. | three.js, react-three-fiber |
 
-## Where AI generation helps and where it does not
+An AI agent can drive steps 2 to 6 through Blender MCP, with the Higgsfield and Tripo connections installed next to it.
 
-AI 3D generators turn a text prompt or a photo into a model. They are good at single objects: a chair, a lab bench, a tree. They do not produce an accurate, recognisable real building. Buildings come from scans and photos.
+## AI tools
 
-| Tool | Type | Notes |
-|------|------|-------|
-| Blender MCP | Open source | Lets an AI agent control Blender directly. |
-| Hunyuan3D, TRELLIS | Open models | Could run on the project's own server, matching the self-hosted rule. Not yet tested on its hardware. |
-| Higgsfield | Hosted, paid credits | Has a Blender plugin and a connection for Claude. |
-| Tripo | Hosted | Has an official MCP server. |
+Higgsfield and Tripo are the project's chosen tools for modelling, texturing and compositing. Both are hosted services. The project's self-hosted rule covers AI features inside the app and does not apply to asset creation.
 
-Hosted generators send data to an outside service. Whether the project's "self-hosted models only" rule applies to asset creation, or only to AI features inside the app, is an open question in [DECISIONS.md](DECISIONS.md).
+| Tool | Role |
+|------|------|
+| Tripo | Turns text or photos into 3D models. |
+| Higgsfield | Generates models, textures, images and composites from inside Blender through its plugin, and has a connection for Claude. |
+| Blender MCP | Open source. Lets an AI agent control Blender directly. |
+
+What to expect from generated models:
+
+- They are strongest on single objects: a chair, a lab bench, a tree.
+- A generator does not know what a real building looks like. For real buildings and rooms, always start from the project's own photos and scans, never from a text prompt alone.
+- Generated geometry is often heavy. Every model goes through the optimise step before it is published.
+
+Hunyuan3D and TRELLIS are open models that could run on the project's own server if a self-hosted option is ever needed. They have not been tested on its hardware.
 
 ## Scans feed the map too
 
