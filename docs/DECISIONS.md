@@ -16,15 +16,14 @@ Add a row when something is decided. Move a question up to the log when it is an
 | 2026-12-17 | Any AI inside the app uses self-hosted open models only, running on the project's own server. |
 | 2026-12-17 | The 3D world is for VR and must also be displayable on UM's website. Models need not be measurement-precise. |
 | 2026-12-17 | No speech model is needed. |
+| 2026-12-17 | The self-hosted rule covers AI features inside the app only. Hosted tools are allowed for creating 3D assets. Higgsfield and Tripo are the chosen tools for modelling, texturing and compositing. |
+| 2026-12-17 | The documentation lives on `main`. Changes go through pull requests. |
+| 2026-12-17 | Stack confirmed: Expo (React Native) with TypeScript for the app, Supabase for login, data and storage, MapLibre for the map, and three.js on the web for the 3D world. The reasons are in [ARCHITECTURE.md](ARCHITECTURE.md). |
 
 ## Proposed, awaiting confirmation
 
 | Proposal | Reason |
 |----------|--------|
-| Expo (React Native) with TypeScript for the app | One codebase, and the same language as the 3D world. |
-| Supabase for login, data and storage | Covers accounts, places and feedback without running servers. |
-| MapLibre for the map | Open source and able to draw custom floor plans. |
-| three.js on the web for the 3D world | One link works on UM's website, in the app and in VR. |
 | Report button, posting rules and hide-a-post in the feedback POC | Public posts that name people carry legal risk for the person storing them. |
 
 ## Open questions
@@ -33,7 +32,6 @@ Add a row when something is decided. Move a question up to the log when it is an
 2. **Identity check.** Is a verified UM email address enough to prove someone is a UM student or staff member? Which email domains count?
 3. **Feedback authorship.** Are posts shown with the author's name, or anonymous to other users while known to moderators?
 4. **Feedback about named people.** Are there rules or limits for posts that name a lecturer or staff member?
-5. **AI for asset creation.** Does "self-hosted models only" also apply to generating 3D assets, or only to AI features inside the app? This decides whether hosted tools such as Higgsfield and Tripo are allowed.
-6. **VR hardware.** Which headset is the target for testing the 3D world?
-7. **Hosting the 3D world.** Where does the web page live during the POC, before UM hosts it?
-8. **Personal data.** What does Malaysia's Personal Data Protection Act require of a student-run app that stores UM emails and user posts?
+5. **VR hardware.** Which headset is the target for testing the 3D world?
+6. **Hosting the 3D world.** Where does the web page live during the POC, before UM hosts it?
+7. **Personal data.** What does Malaysia's Personal Data Protection Act require of a student-run app that stores UM emails and user posts?

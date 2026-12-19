@@ -23,7 +23,7 @@ No app code exists yet. The repository holds planning documents.
 ## Hard rules
 
 1. **Stay inside the POC.** The pilot area is the Department of Physics. Do not build turn-by-turn navigation, route finding, the AI chatbot, the booking agent, or any integration with MAYA, Spectrum or UM booking systems. If a task seems to need one of these, stop and ask.
-2. **Self-hosted AI only.** Any AI feature inside the app must use open models running on the project's own server. Never add a hosted AI service or its SDK, such as OpenAI, Anthropic or Google, to the app or backend.
+2. **Self-hosted AI only.** Any AI feature inside the app must use open models running on the project's own server. Never add a hosted AI service or its SDK, such as OpenAI, Anthropic or Google, to the app or backend. This rule is about what runs in the product. Hosted tools are allowed for creating 3D assets, see `docs/3D-PIPELINE.md`.
 3. **UM users only.** Every feature sits behind sign-in. Registration is limited to UM students and staff.
 4. **Feedback is public to signed-in users.** Every post needs a report button, and moderators must be able to hide a post. Do not ship feedback without these.
 5. **No secrets in Git.** Keys and passwords go in environment files that are not committed. Provide a `.env.example` with placeholder values.
@@ -33,7 +33,7 @@ No app code exists yet. The repository holds planning documents.
 
 ## Stack
 
-Proposed, see `docs/DECISIONS.md` for what is confirmed.
+Confirmed on 2026-12-17, see `docs/DECISIONS.md`. Do not swap a part of it without asking.
 
 - App: Expo (React Native), TypeScript, in `apps/mobile`.
 - Backend: Supabase (Postgres), with schema and access rules in `supabase/migrations`.

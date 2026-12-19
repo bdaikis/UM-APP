@@ -23,9 +23,12 @@ What the project uses, what AI coding agents should have installed, and what is 
 | [pmndrs xr](https://github.com/pmndrs/xr) | 2.6k | VR headset support |
 | [Blender](https://github.com/blender/blender) | 24k | Modelling and optimising |
 | [BlenderGIS](https://github.com/domlysz/BlenderGIS) or [Blosm](https://github.com/vvoovv/blosm) | 9.9k / 2.2k | Importing building outlines from open map data |
-| [Hunyuan3D](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) or [TRELLIS](https://github.com/microsoft/TRELLIS) | 16k / 15k | Open models for generating props. To be tested on the project's server. |
+| [Higgsfield](https://higgsfield.ai/blog/higgsfield-blender-plugin) | hosted | Generating models, textures and composites inside Blender through its plugin |
+| [Tripo](https://www.tripo3d.ai) | hosted | Generating 3D models from text and photos |
 
-Capture is done with an iPhone's LiDAR, using Apple RoomPlan or a scanning app such as Polycam.
+Higgsfield and Tripo are hosted services the project owner already has access to. They are allowed because the self-hosted rule covers AI inside the app, not asset creation. [Hunyuan3D](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) (16k) and [TRELLIS](https://github.com/microsoft/TRELLIS) (15k) are open alternatives if a self-hosted option is ever needed.
+
+Reference capture is done with an iPhone's LiDAR, using Apple RoomPlan or a scanning app such as Polycam.
 
 ## Tools for AI coding agents
 
@@ -38,6 +41,8 @@ Capture is done with an iPhone's LiDAR, using Apple RoomPlan or a scanning app s
 | [Context7](https://github.com/upstash/context7) | 67k | Supplies current library documentation, which reduces outdated code. |
 | [Frontend design skill](https://github.com/anthropics/claude-plugins-official) | 50k (whole collection) | Better-looking screens. Matters for a demo to UM. |
 | [Blender MCP](https://github.com/ahujasid/mcp-for-blender) | 39k | Lets an agent control Blender. Install on the computer that runs Blender, when 3D work starts. |
+| [Higgsfield connection for Claude](https://higgsfield.ai/blog/higgsfield-blender-plugin) | n/a | Lets an agent run Higgsfield generation and its Blender plugin. Install alongside Blender MCP. |
+| [Tripo MCP](https://github.com/Tripo-Developer/tripo-mcp) | 0.3k | Lets an agent request Tripo models. Install alongside Blender MCP. |
 
 ### Keep
 
@@ -54,7 +59,6 @@ Capture is done with an iPhone's LiDAR, using Apple RoomPlan or a scanning app s
 |------|-------|------|
 | [Superpowers](https://github.com/obra/superpowers) | 339k | Planning, test-first and debugging workflows. It changes how every session runs, so add it once coding starts and see whether it helps. |
 | [Mobile MCP](https://github.com/mobile-next/mobile-mcp) | 11k | Lets an agent drive a simulator or phone. Needs a computer with a simulator. |
-| [Higgsfield](https://higgsfield.ai/blog/higgsfield-blender-plugin) and [Tripo MCP](https://github.com/Tripo-Developer/tripo-mcp) | n/a / 0.3k | Hosted 3D generators with paid credits. Allowed only if the self-hosted rule does not cover asset creation. See [DECISIONS.md](DECISIONS.md). |
 
 ### Not now
 
@@ -70,5 +74,5 @@ These belong to work that is on hold. Do not add them until that work starts.
 ## Rules for adding a tool
 
 1. It solves a problem the project has now, not one it might have later.
-2. It is open source and actively maintained, or there is a written reason for the exception.
+2. It is open source and actively maintained, or there is a written reason for the exception. Higgsfield and Tripo are the current exceptions, for 3D asset creation.
 3. It is recorded in this file.
