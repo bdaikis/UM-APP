@@ -43,6 +43,7 @@ Reference capture is done with an iPhone's LiDAR, using Apple RoomPlan or a scan
 | [Blender MCP](https://github.com/ahujasid/mcp-for-blender) | 39k | Lets an agent control Blender. Install on the computer that runs Blender, when 3D work starts. |
 | [Higgsfield connection for Claude](https://higgsfield.ai/blog/higgsfield-blender-plugin) | n/a | Lets an agent run Higgsfield generation and its Blender plugin. Install alongside Blender MCP. |
 | [Tripo MCP](https://github.com/Tripo-Developer/tripo-mcp) | 0.3k | Lets an agent request Tripo models. Install alongside Blender MCP. |
+| [Superpowers](https://github.com/obra/superpowers) | 339k | The one coding workflow for this project: plan before coding, tests first, small reviewed steps. Turned on for this repository in `.claude/settings.json`. How it fits the project rules is in [CLAUDE.md](../CLAUDE.md#coding-workflow-superpowers). |
 
 ### Keep
 
@@ -57,7 +58,6 @@ Reference capture is done with an iPhone's LiDAR, using Apple RoomPlan or a scan
 
 | Tool | Stars | Note |
 |------|-------|------|
-| [Superpowers](https://github.com/obra/superpowers) | 339k | Planning, test-first and debugging workflows. It changes how every session runs, so add it once coding starts and see whether it helps. |
 | [Mobile MCP](https://github.com/mobile-next/mobile-mcp) | 11k | Lets an agent drive a simulator or phone. Needs a computer with a simulator. |
 
 ### Not now

@@ -58,6 +58,28 @@ Confirmed on 2026-12-17, see `docs/DECISIONS.md`. Do not swap a part of it witho
 - If the documents and the code disagree, say so and ask which is right.
 - Report honestly: if something is untested or unfinished, say that.
 
+## Coding workflow: Superpowers
+
+This repository uses [Superpowers](https://github.com/obra/superpowers) as its one coding workflow. Do not add a second workflow framework, such as GSD or BMAD. `.claude/settings.json` turns the plugin on for Claude Code. If its skills are not available in your session, follow the same steps by hand.
+
+The steps, in order:
+
+1. **Brainstorm** before building anything. Ask questions until the goal is clear, then write a short design.
+2. **Write a plan** of small tasks, each with exact files and a way to check it.
+3. **Build test-first.** Write a failing test, make it pass, then tidy up.
+4. **Review** the work against the plan before it is finished.
+5. **Finish** by opening a pull request.
+
+How Superpowers fits the rules above:
+
+- **This file wins.** If a Superpowers skill and this file disagree, follow this file. Superpowers itself puts project instructions ahead of its skills.
+- **Brainstorming stays inside the POC.** A design that needs navigation, the chatbot, booking or a UM system integration is out of scope: stop and ask.
+- **Designs and plans** are saved where Superpowers puts them, in `docs/superpowers/specs/` and `docs/superpowers/plans/`. They are working notes. Settled decisions still go in `docs/DECISIONS.md`, and scope changes in `docs/POC.md`.
+- **Finishing always means a pull request.** Never merge into `main` locally or push to `main`, even if the finishing skill offers it.
+- **Branches.** Use the branch name your session gives you if it gives one. Otherwise create a branch per feature. Do not leave stray worktrees or branches behind.
+- **Tests.** Until test runners are set up, a task is not finished until its check is written down and run. Report anything left untested.
+- **Telemetry** from the plugin's optional visual companion is turned off in `.claude/settings.json`.
+
 ## Commands
 
 None yet. When the app is scaffolded, list here how to install, run, test and lint each part.
