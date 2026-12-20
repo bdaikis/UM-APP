@@ -1,0 +1,39 @@
+{
+  "common": {
+    "appName": "UM App",
+    "continue": "Teruskan",
+    "signOut": "Log keluar",
+    "somethingWentWrong": "Berlaku ralat. Semak sambungan anda dan cuba lagi."
+  },
+  "signIn": {
+    "title": "Log masuk dengan e-mel UM anda",
+    "subtitle": "Pelajar menggunakan @siswa.um.edu.my dan staf menggunakan @um.edu.my. Kami akan menghantar kod 6 digit ke e-mel anda.",
+    "emailLabel": "E-mel UM",
+    "emailPlaceholder": "anda@siswa.um.edu.my",
+    "sendCode": "Hantar kod",
+    "notUmEmail": "Gunakan e-mel UM anda: @siswa.um.edu.my untuk pelajar atau @um.edu.my untuk staf.",
+    "codeTitle": "Masukkan kod anda",
+    "codeSentTo": "Kami telah menghantar kod 6 digit ke {{email}}.",
+    "codeLabel": "Kod 6 digit",
+    "verify": "Log masuk",
+    "wrongCode": "Kod itu salah atau telah tamat tempoh. Semak semula, atau hantar kod baharu.",
+    "resend": "Hantar kod baharu",
+    "changeEmail": "Guna e-mel lain"
+  },
+  "displayName": {
+    "title": "Pilih nama paparan",
+    "subtitle": "Pengguna UM App yang lain akan melihat nama ini.",
+    "label": "Nama paparan",
+    "tooShort": "Gunakan sekurang-kurangnya 2 aksara.",
+    "tooLong": "Gunakan tidak lebih daripada 40 aksara.",
+    "save": "Simpan"
+  },
+  "tabs": {
+    "map": "Peta",
+    "feedback": "Maklum balas"
+  },
+  "home": {
+    "mapComingSoon": "Peta Jabatan Fizik akan tersedia tidak lama lagi.",
+    "feedbackComingSoon": "Maklum balas akan tersedia tidak lama lagi."
+  }
+}
