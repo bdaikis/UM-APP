@@ -21,6 +21,7 @@ Add a row when something is decided. Move a question up to the log when it is an
 | 2026-12-17 | Stack confirmed: Expo (React Native) with TypeScript for the app, Supabase for login, data and storage, MapLibre for the map, and three.js on the web for the 3D world. The reasons are in [ARCHITECTURE.md](ARCHITECTURE.md). |
 | 2026-12-19 | AI coding agents follow one workflow, Superpowers. It was chosen over GSD (lighter, enforces less) and BMAD (simulates a whole team and would repeat the planning already done). Do not add a second workflow framework. |
 | 2026-12-20 | UM is not contacted until the POC is finished. The POC is then presented to UM, and help and resources are requested only after that. Floor plans for the POC come from the project's own LiDAR scans and survey. |
+| 2026-12-20 | Build order for the POC: the map and feedback first, the 3D model last. |
 
 ## Proposed, awaiting confirmation
 

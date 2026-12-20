@@ -41,8 +41,11 @@ The POC is built without asking UM for anything. UM is approached only once it i
 | 1 | Foundation | Expo app, Supabase project, sign-up restricted to UM identities. |
 | 2 | Map | Physics floor plans on the map, GPS position, room and amenity search. |
 | 3 | Feedback | Posting, browsing, upvotes, photos, map pins, reporting, top issues. |
-| 4 | 3D | Physics building model, published as a web page, working in VR. |
-| 5 | Pilot | Physics students use it. Collect usage and feedback, then present to UM. |
+| 4 | Pilot | Physics students use the map and feedback. Collect usage and top issues. |
+| 5 | 3D | Physics building model, published as a web page, working in VR. |
+| 6 | Present | Demo, usage summary and top issues presented to UM. |
+
+**Priority.** The map and feedback are built first. The 3D model is built last, and the pilot does not wait for it.
 
 Milestone 0 has no code in it and decides how fast everything else goes. It can start today.
 
