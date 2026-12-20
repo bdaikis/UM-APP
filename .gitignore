@@ -1,0 +1,18 @@
+# Dependencies and build output
+node_modules/
+dist/
+web-build/
+.expo/
+
+# Environment files hold keys. Commit only .env.example.
+.env
+.env.*
+!.env.example
+
+# Supabase local state
+supabase/.temp/
+supabase/.branches/
+
+# OS and editor
+.DS_Store
+*.log
