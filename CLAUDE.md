@@ -29,7 +29,7 @@ No app code exists yet. The repository holds planning documents.
 5. **No secrets in Git.** Keys and passwords go in environment files that are not committed. Provide a `.env.example` with placeholder values.
 6. **Do not invent campus data.** Room names, codes, floors and positions must come from real floor plans, scans or a survey. Use clearly labelled sample data for development, and never mix it with real data.
 7. **Minimal personal data.** Store only what a feature needs. This is a public repository, so never commit real user data, emails or student IDs.
-8. **Do not contact UM or anyone else** on the project's behalf. Draft messages for the owner to send.
+8. **Do not contact UM or anyone else** on the project's behalf. UM is not approached until the POC is finished, so do not plan work that depends on UM's help, data or permission, and do not draft outreach to UM unless the owner asks.
 
 ## Stack
 

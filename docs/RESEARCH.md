@@ -28,12 +28,14 @@ Takeaway: a real 3D walk-through that runs on the university's own website and i
 
 ## Who to contact at UM for floor plans
 
+**Not yet.** UM is approached only after the POC is finished, see [DECISIONS.md](DECISIONS.md). These contacts are kept for that stage.
+
 | Who | Why | Contact |
 |-----|-----|---------|
 | Department of Physics | The pilot area. A request backed by the department carries more weight. Start here. | ketua_fizik@um.edu.my, 03-7967 4206 ([source](https://physics.um.edu.my/index)) |
 | Estates Department | Its Architecture unit keeps the archive of building drawings and UM's geospatial data. Its Property Management Division registers space codes and gives space information to departments and students on request. | pengarah_p@um.edu.my, 03-7967 3999 ([source](https://jpphb.um.edu.my/services)) |
 
-If floor plans are not available, the buildings can be scanned with an iPhone's LiDAR. See [POC.md](POC.md).
+For the POC, the buildings are scanned with an iPhone's LiDAR instead. See [POC.md](POC.md).
 
 ## 3D tooling
 
