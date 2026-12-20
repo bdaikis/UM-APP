@@ -6,7 +6,7 @@ This is a student-run project. The current goal is a proof of concept (POC) cove
 
 ## Status
 
-Planning. No app code yet. See [docs/POC.md](docs/POC.md) for what gets built first.
+Milestone 1 (foundation) is built: the app installs, and UM students and staff sign in with a code sent to their UM email. The map and feedback come next. See [docs/POC.md](docs/POC.md) for the plan, and [CLAUDE.md](CLAUDE.md#commands) for how to run it.
 
 ## The four features
 

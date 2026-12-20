@@ -6,7 +6,7 @@ Read this before doing anything in this repository.
 
 A mobile app for Universiti Malaya (UM) students and staff: a room-level campus map, public feedback, and a 3D replica of the campus for VR. It is a student-run project. The current goal is a proof of concept (POC) for the Department of Physics that earns official UM support.
 
-No app code exists yet. The repository holds planning documents.
+The foundation is built: the Expo app in `apps/mobile` with UM-only sign-in, and the Supabase schema in `supabase/`. The map and feedback are next.
 
 ## Read first
 
@@ -82,4 +82,26 @@ How Superpowers fits the rules above:
 
 ## Commands
 
-None yet. When the app is scaffolded, list here how to install, run, test and lint each part.
+Database (repository root, needs Docker):
+
+```bash
+npm install            # Supabase CLI, pinned
+npm run db:start       # local Supabase: database, auth, and Mailpit for emails at http://127.0.0.1:54324
+npm run db:reset       # rebuild the local database from supabase/migrations
+npm run test:db        # pgTAP tests in supabase/tests/database
+npm run test:auth      # sign-up checked end to end against the local auth server
+```
+
+App (`apps/mobile`):
+
+```bash
+npm install
+cp .env.example .env   # then fill in the values printed by npm run db:start
+npm start              # Expo dev server
+npm test               # Jest unit and screen tests
+npm run typecheck
+npm run lint
+maestro test .maestro/sign-in.yaml -e EMAIL=test-1@siswa.um.edu.my   # needs a development build on a simulator
+```
+
+Add packages to the app with `npx expo install <package>`, not `npm install`, so versions match the Expo SDK.
