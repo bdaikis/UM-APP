@@ -20,6 +20,8 @@ Add a row when something is decided. Move a question up to the log when it is an
 | 2026-12-17 | The documentation lives on `main`. Changes go through pull requests. |
 | 2026-12-17 | Stack confirmed: Expo (React Native) with TypeScript for the app, Supabase for login, data and storage, MapLibre for the map, and three.js on the web for the 3D world. The reasons are in [ARCHITECTURE.md](ARCHITECTURE.md). |
 | 2026-12-19 | AI coding agents follow one workflow, Superpowers. It was chosen over GSD (lighter, enforces less) and BMAD (simulates a whole team and would repeat the planning already done). Do not add a second workflow framework. |
+| 2026-12-20 | UM is not contacted until the POC is finished. The POC is then presented to UM, and help and resources are requested only after that. Floor plans for the POC come from the project's own LiDAR scans and survey. |
+| 2026-12-20 | Build order for the POC: the map and feedback first, the 3D model last. |
 
 ## Proposed, awaiting confirmation
 
@@ -29,10 +31,9 @@ Add a row when something is decided. Move a question up to the log when it is an
 
 ## Open questions
 
-1. **Floor plans.** Will UM provide drawings for the physics buildings, or do they need to be scanned?
-2. **Identity check.** Is a verified UM email address enough to prove someone is a UM student or staff member? Which email domains count?
-3. **Feedback authorship.** Are posts shown with the author's name, or anonymous to other users while known to moderators?
-4. **Feedback about named people.** Are there rules or limits for posts that name a lecturer or staff member?
-5. **VR hardware.** Which headset is the target for testing the 3D world?
-6. **Hosting the 3D world.** Where does the web page live during the POC, before UM hosts it?
-7. **Personal data.** What does Malaysia's Personal Data Protection Act require of a student-run app that stores UM emails and user posts?
+1. **Identity check.** Is a verified UM email address enough to prove someone is a UM student or staff member? Which email domains count?
+2. **Feedback authorship.** Are posts shown with the author's name, or anonymous to other users while known to moderators?
+3. **Feedback about named people.** Are there rules or limits for posts that name a lecturer or staff member?
+4. **VR hardware.** Which headset is the target for testing the 3D world?
+5. **Hosting the 3D world.** Where does the web page live during the POC, before UM hosts it?
+6. **Personal data.** What does Malaysia's Personal Data Protection Act require of a student-run app that stores UM emails and user posts?
