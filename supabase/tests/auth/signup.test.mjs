@@ -1,6 +1,6 @@
 // End-to-end check of UM-only sign-up against the local Supabase stack.
 // Needs: npx supabase start   Run: npm run test:auth
-import { test } from 'node:test';
+import { before, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 
@@ -38,6 +38,18 @@ async function latestCodeFor(email) {
   }
   return { count: 0, code: undefined };
 }
+
+// For about 10 seconds after a start, the local auth server has not loaded our email
+// template yet and sends its default email, which has a link and no code. Wait for ours.
+before(async () => {
+  for (let attempt = 0; attempt < 10; attempt++) {
+    const email = `warmup-${Date.now()}@siswa.um.edu.my`;
+    assert.equal((await requestCode(email)).status, 200, 'local auth server accepts a UM email');
+    if ((await latestCodeFor(email)).code) return;
+    await new Promise((resolve) => setTimeout(resolve, 2000));
+  }
+  throw new Error('Sign-in emails never contained a 6-digit code. Check supabase/templates/otp-code.html.');
+});
 
 test('a non-UM email is refused with the domain message', async () => {
   const res = await requestCode(`test-${Date.now()}@gmail.com`);

@@ -10,7 +10,9 @@ The database schema, access rules and auth settings for the UM App.
 | `tests/database/` | pgTAP tests, run with `npm run test:db` |
 | `tests/auth/` | Sign-up checked end to end, run with `npm run test:auth` |
 
-Commands are in [CLAUDE.md](../CLAUDE.md#commands). Local emails are not sent: read them in Mailpit at http://127.0.0.1:54324.
+Commands are in [CLAUDE.md](../CLAUDE.md#commands). Local emails are not sent: read them in Mailpit at http://127.0.0.1:54324. For about 10 seconds after `db:start`, the local auth server may send its default email with a link instead of a code. Ask for a new code and it will be right.
+
+`npm run db:start` starts only the services the app uses now, to save memory. When a feature needs another one, such as storage for feedback photos, remove it from the `-x` list in the root `package.json`.
 
 ## Going live
 
