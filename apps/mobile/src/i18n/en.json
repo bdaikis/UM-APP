@@ -1,0 +1,39 @@
+{
+  "common": {
+    "appName": "UM App",
+    "continue": "Continue",
+    "signOut": "Sign out",
+    "somethingWentWrong": "Something went wrong. Check your connection and try again."
+  },
+  "signIn": {
+    "title": "Sign in with your UM email",
+    "subtitle": "Students use @siswa.um.edu.my and staff use @um.edu.my. We'll email you a 6-digit code.",
+    "emailLabel": "UM email",
+    "emailPlaceholder": "you@siswa.um.edu.my",
+    "sendCode": "Send code",
+    "notUmEmail": "Use your UM email: @siswa.um.edu.my for students or @um.edu.my for staff.",
+    "codeTitle": "Enter your code",
+    "codeSentTo": "We sent a 6-digit code to {{email}}.",
+    "codeLabel": "6-digit code",
+    "verify": "Sign in",
+    "wrongCode": "That code is wrong or has expired. Check it, or send a new one.",
+    "resend": "Send a new code",
+    "changeEmail": "Use a different email"
+  },
+  "displayName": {
+    "title": "Choose a display name",
+    "subtitle": "Other UM App users will see this name.",
+    "label": "Display name",
+    "tooShort": "Use at least 2 characters.",
+    "tooLong": "Use 40 characters or fewer.",
+    "save": "Save"
+  },
+  "tabs": {
+    "map": "Map",
+    "feedback": "Feedback"
+  },
+  "home": {
+    "mapComingSoon": "The Department of Physics map is coming soon.",
+    "feedbackComingSoon": "Feedback is coming soon."
+  }
+}

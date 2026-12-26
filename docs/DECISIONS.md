@@ -22,6 +22,7 @@ Add a row when something is decided. Move a question up to the log when it is an
 | 2026-12-19 | AI coding agents follow one workflow, Superpowers. It was chosen over GSD (lighter, enforces less) and BMAD (simulates a whole team and would repeat the planning already done). Do not add a second workflow framework. |
 | 2026-12-20 | UM is not contacted until the POC is finished. The POC is then presented to UM, and help and resources are requested only after that. Floor plans for the POC come from the project's own LiDAR scans and survey. |
 | 2026-12-20 | Build order for the POC: the map and feedback first, the 3D model last. |
+| 2026-12-20 | Sign-in uses a 6-digit code sent to a UM email. No passwords. Only `@siswa.um.edu.my` (students) and `@um.edu.my` (staff) can register, and the role comes from the domain. The database enforces this. |
 
 ## Proposed, awaiting confirmation
 
@@ -31,9 +32,8 @@ Add a row when something is decided. Move a question up to the log when it is an
 
 ## Open questions
 
-1. **Identity check.** Is a verified UM email address enough to prove someone is a UM student or staff member? Which email domains count?
-2. **Feedback authorship.** Are posts shown with the author's name, or anonymous to other users while known to moderators?
-3. **Feedback about named people.** Are there rules or limits for posts that name a lecturer or staff member?
-4. **VR hardware.** Which headset is the target for testing the 3D world?
-5. **Hosting the 3D world.** Where does the web page live during the POC, before UM hosts it?
-6. **Personal data.** What does Malaysia's Personal Data Protection Act require of a student-run app that stores UM emails and user posts?
+1. **Feedback authorship.** Are posts shown with the author's name, or anonymous to other users while known to moderators?
+2. **Feedback about named people.** Are there rules or limits for posts that name a lecturer or staff member?
+3. **VR hardware.** Which headset is the target for testing the 3D world?
+4. **Hosting the 3D world.** Where does the web page live during the POC, before UM hosts it?
+5. **Personal data.** What does Malaysia's Personal Data Protection Act require of a student-run app that stores UM emails and user posts?

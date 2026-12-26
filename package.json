@@ -1,0 +1,15 @@
+{
+  "name": "um-app",
+  "private": true,
+  "description": "UM App: database and tooling at the repository root. The phone app is in apps/mobile.",
+  "scripts": {
+    "db:start": "supabase start -x realtime,storage-api,imgproxy,postgres-meta,studio,edge-runtime,logflare,vector,supavisor",
+    "db:stop": "supabase stop",
+    "db:reset": "supabase db reset",
+    "test:db": "supabase test db",
+    "test:auth": "node --test supabase/tests/auth/*.test.mjs"
+  },
+  "devDependencies": {
+    "supabase": "3.7.0"
+  }
+}

@@ -13,6 +13,11 @@ What the project uses, what AI coding agents should have installed, and what is 
 | [Turf](https://github.com/Turfjs/turf) | 11k | Distances and nearest-place calculations |
 | [TanStack Query](https://github.com/TanStack/query) | 51k | Loading and caching data in the app |
 | [Maestro](https://github.com/mobile-dev-inc/Maestro) | 17k | End-to-end tests |
+| [Expo Router](https://docs.expo.dev/router/introduction/) | part of Expo | Screens and navigation |
+| [i18next](https://github.com/i18next/i18next) and [react-i18next](https://github.com/i18next/react-i18next), with `expo-localization` | 8k / 10k | English and Bahasa Malaysia text, chosen from the phone's language |
+| `expo-sqlite` | part of Expo | Keeps the sign-in session on the phone, as Expo's Supabase guide recommends |
+| [Jest](https://github.com/jestjs/jest) with `jest-expo` and [React Native Testing Library](https://github.com/callstack/react-native-testing-library) | 45k / 3k | Unit and screen tests |
+| [Supabase CLI](https://github.com/supabase/cli), with pgTAP and Mailpit | n/a | Local database and auth, database tests, and a local inbox for sign-in codes |
 
 ## 3D world
 

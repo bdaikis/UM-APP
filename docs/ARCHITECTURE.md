@@ -67,7 +67,7 @@ A first sketch. Names may change when the schema is written.
 
 | Table | Holds |
 |-------|-------|
-| `profiles` | One row per user: role (student or staff), display name. |
+| `profiles` | One row per user: role (student or staff), display name. Built. |
 | `buildings` | Name, code, outline on the map. |
 | `floors` | Building, level number, floor plan geometry. |
 | `places` | Every room, office and amenity: name, code, type, building, floor, position, optional photo. |
@@ -90,7 +90,16 @@ Rules that shape the schema:
 
 ## Sign-up
 
-Only UM students and staff may register. Without access to UM's systems, the practical check is a verified UM email address. The exact email domains need confirming before this is built.
+Only UM students and staff may register. Without access to UM's systems, the check is a verified UM email address.
+
+- A person enters their UM email and receives a 6-digit code. There are no passwords.
+- Only `@siswa.um.edu.my` (student) and `@um.edu.my` (staff) are accepted, matched exactly and ignoring capitals. Subdomains and look-alikes are refused.
+- The role comes from the domain and cannot be changed by the user.
+- The database enforces the rule twice: a "before user created" auth hook refuses other domains with a clear message, and a trigger on `auth.users` refuses them again and creates the profile. The app checks the domain too, but only for instant feedback.
+- An account's email cannot be changed to a non-UM address, or between student and staff.
+- `profiles` holds the role and display name. The email stays in Supabase's own `auth.users` table and is not copied.
+
+The schema is in `supabase/migrations/20261220000000_foundation.sql`.
 
 ## Security basics
 

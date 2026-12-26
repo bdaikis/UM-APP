@@ -1,0 +1,28 @@
+# Sign in with a UM email and reach the tabs.
+# Needs: the local Supabase stack (npm run db:start at the repository root), a development
+# build of the app on a simulator or phone, and Mailpit at http://127.0.0.1:54324 to read
+# the code. Run: maestro test .maestro/sign-in.yaml -e EMAIL=you-$(date +%s)@siswa.um.edu.my
+appId: com.anonymous.umapp
+---
+- launchApp:
+    clearState: true
+- tapOn: "UM email"
+- inputText: "someone@gmail.com"
+- tapOn: "Send code"
+- assertVisible: "Use your UM email.*"
+- eraseText
+- inputText: ${EMAIL}
+- tapOn: "Send code"
+- assertVisible: "Enter your code"
+- runScript:
+    file: read-code.js
+    env:
+      EMAIL: ${EMAIL}
+- tapOn: "6-digit code"
+- inputText: ${output.code}
+- tapOn: "Sign in"
+- assertVisible: "Choose a display name"
+- tapOn: "Display name"
+- inputText: "Maestro Test"
+- tapOn: "Save"
+- assertVisible: "The Department of Physics map is coming soon."
